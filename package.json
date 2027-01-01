@@ -1,0 +1,13 @@
+{
+  "name": "alphalens-ai",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,green \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "start": "concurrently -n web,api -c cyan,green \"npm --prefix frontend run start\" \"npm --prefix backend run start\"",
+    "test": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
